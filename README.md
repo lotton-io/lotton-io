@@ -5,5 +5,6 @@ Verifiable on-chain USDT draws on the **TON blockchain** — tickets from **1 US
 - **Website (EN):** https://lotton.io/en/
 - **Сайт (RU):** https://lotton.io/ru/
 - **Telegram Bot / Mini App:** https://t.me/lottonio_bot
-- **Independent Verifier & Mainnet Contracts:** [lotton-io/lotton-verify](https://github.com/lotton-io/lotton-verify)
+- **Smart Contracts (Tolk 1.5, Source-Available):** [lotton-io/lotton-contracts](https://github.com/lotton-io/lotton-contracts)
+- **Independent Draw Verifier (CLI, MIT):** [lotton-io/lotton-verify](https://github.com/lotton-io/lotton-verify)
 - **Live On-Chain Honesty API:** https://lotton.io/api/v1/honesty
